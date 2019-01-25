@@ -6,3 +6,4 @@
 |4  | Integrate Database into project | 2 |
 |5  | Generate Reports | 5 |
 |6  | Integrate with zube.io | 1 |
+|7  | Give user choice on which report to view | 1 |
