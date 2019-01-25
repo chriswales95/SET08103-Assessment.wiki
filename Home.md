@@ -1,5 +1,3 @@
-# Welcome to the SET08103-Assessment wiki!
-
 ## Team Roles:
 
 Scrum Master: [Ciaran Brady](https://github.com/CiaranABrady)
