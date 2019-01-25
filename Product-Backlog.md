@@ -4,3 +4,5 @@
 | 2    | Finish Backlog | 0.5 |
 | 3  | Create first release | 0.5 |
 |4  | Integrate Database into project | 2 |
+|5  | Generate Reports | 5 |
+|6  | Integrate with zube.io | 1 |
